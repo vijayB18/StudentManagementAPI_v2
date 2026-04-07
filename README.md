@@ -184,3 +184,11 @@ All APIs are secured using JWT and tested via Swagger.
 * This project focuses on backend API development.
 * Swagger is used for API testing.
 * SQLite is used for easy local database setup.
+
+---
+🙌 Author
+
+Vijay Bagali
+
+---
+
